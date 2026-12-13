@@ -16,6 +16,7 @@ print("Type of message:", result)
 
 print(dir(__builtins__))  # List all built-in functions and constants
 
+# Using AI with TODO command
 # import math
 # # TODO: Add more mathematical operations
 # print("Mathematical operations:")
