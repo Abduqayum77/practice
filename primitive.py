@@ -26,3 +26,21 @@ print(f'the result with upper method:', {result})
 result = course.replace("FullStack", "MasterClass")
 print(f'the result with replace method:', {result})
 print(result)
+
+print("====== boolean ======")
+# functions --> type() input() bool() int() str()
+
+# y = input("Give your value for y: ")
+# print("y:", y)
+
+# result3 = y.isnumeric()
+# print(f"the input value is numeric: {result3}")
+
+# TRUTHY vs FALSY value
+# TRUTHY --> True, 100, -100, "MIT"
+# FALSY --> False, 0, "", None
+
+test_falsy = "" or False or None or 0
+test_truthy = "MIT" or True or 77 or -77
+print("The FALSY:", bool(test_falsy))
+print("The TRUTHY:", bool(test_truthy))
