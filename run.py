@@ -1,5 +1,20 @@
-message = "Hello World!"
+# Dunder:
+#  __builtins__ --> python'ning system varibale hisoblanadi,
+#  __init__ --> python'ning nigizi,
+#  __name__, __main__, __file__, __doc__, __package__
+message = "PYTHON: Everything is an object"
 print(message)
+
+result = type(message)
+print("Type of message:", result)
+
+''' In Python, there are builtin tools:
+ (1) TYPES --> int, float, str, list, dict
+ (2) FUNCTIONS --> print(), len(), type(), input()
+ (3) CONSTANTS --> True, False, None
+'''
+
+print(dir(__builtins__))  # List all built-in functions and constants
 
 # import math
 # # TODO: Add more mathematical operations
