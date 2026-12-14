@@ -29,3 +29,22 @@ print("result1", result1)
 
 result2 = greeting('Martin')
 print("result2", result2)
+
+
+print("===== Keyword vs Default arguments =====")
+
+# DEFINE
+
+
+def give_great(name, age=28):  # Default argument (given to age as default age)
+    print("give_great is executed")
+    return f"Hi {name}, you are {age} years old!"
+
+
+# CALL
+# Keyword argument --> asosiy sababi bizning code'ni boshqa dasturchi yanada aniqrog' tushunishi uchun ishlatida. O'zi shundoq ham argument qilib bersak ishlayveradi code, prosta aniqrog' tushunish uchun ishlatiladi
+result3 = give_great(name="Steve", age=31)
+print("result3:", result3)
+
+result4 = give_great("John")
+print("result4:", result4)
