@@ -47,3 +47,4 @@ new_message = Person.message
 print("new_message:", new_message)
 
 # static method
+Person.explain()
