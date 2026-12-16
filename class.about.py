@@ -34,7 +34,7 @@ person1 = Person("Justin", 25)
 person2 = Person("Martin", 35)
 person3 = Person("John", 22)
 
-# ordinary state (property)
+# ordinary state (property) --> Object lar bilan ishlaydigan state'lar tushuniladi
 print("person1.name:", person1.name)
 
 # ordinary method (property)
@@ -42,7 +42,7 @@ person1.introduce()
 person2.say_age()
 
 print("===== ordinary vs static properties =====")
-# static state
+# static state --> to'g'ridan-to'g'ri class bilan ishlaydigan state'lar tushuniladi
 new_message = Person.message
 print("new_message:", new_message)
 
