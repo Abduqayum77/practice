@@ -49,3 +49,17 @@ print("result3:", result3)
 # Bu yerda age'ni default argument'dan oladi (yani age=28)
 result4 = give_great("John")
 print("result4:", result4)
+
+print("===== Scope =====")
+b = 100  # 3 - uchinchi priority
+
+# DEFINE
+
+
+def calculate(a, b):  # 2 - ikkinchi  priority
+    c = a * b  # 1 - birinchi priority
+    print(f"the c value: {c}")
+
+
+# CALL
+calculate(5, 50)
