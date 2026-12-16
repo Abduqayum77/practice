@@ -46,5 +46,6 @@ def give_great(name, age=28):  # Default argument (given to age as default age)
 result3 = give_great(name="Steve", age=31)
 print("result3:", result3)
 
+# Bu yerda age'ni default argument'dan oladi (yani age=28)
 result4 = give_great("John")
 print("result4:", result4)
